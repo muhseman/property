@@ -1,0 +1,23 @@
+{
+    "0": {
+        "id": 1775089633,
+        "nama": "rumah",
+        "foto": "https:\/\/cdn1-production-images-kly.akamaized.net\/7jfLlyvz6P_0Dh-KvXCFs5tf5jc=\/1280x720\/smart\/filters:quality(75):strip_icc()\/kly-media-production\/medias\/5214975\/original\/088768800_1746786001-7ba6160f-c619-4160-8633-7f463565afca.jpg",
+        "kategori": "rumah",
+        "status": "tersedia"
+    },
+    "2": {
+        "id": 1775093601,
+        "nama": "Everest",
+        "foto": "https:\/\/assetd.kompas.id\/FbDV3PZoCJ9M-D8U1Z-ASQFClhA=\/1024x576\/smart\/filters:format(webp):quality(80)\/https:\/\/kompas.id\/wp-content\/uploads\/2019\/05\/20190529_NEPAL-EVEREST_D_web_1559119648.jpg",
+        "kategori": "tanah",
+        "status": "terjual"
+    },
+    "3": {
+        "id": 1775108349,
+        "nama": "Ruko ",
+        "foto": "https:\/\/i0.wp.com\/www.emporioarchitect.com\/upload\/portofolio\/1280\/desain-rumah-modern-3-lantai-53300124-27228668300124093628-0.jpg",
+        "kategori": "ruko",
+        "status": "tersedia"
+    }
+}
